@@ -9,6 +9,7 @@
 .vite_opt_cache
 .vscode
 dist
+/docs/.vitepress/cache/
 cache
 temp
 examples-temp
