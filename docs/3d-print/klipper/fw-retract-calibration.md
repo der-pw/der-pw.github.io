@@ -6,7 +6,7 @@ import FWRetractCalibrationCalculator from '../../components/FWRetractCalibratio
 
 Klipper bietet die Möglichkeit zur [Firmware Retraction](https://www.klipper3d.org/Config_Reference.html?h=retract#firmware_retraction) über `G10` an. So müssen die Werte nicht mehr hauptsächlich im Slicer angegeben werden, außer das Filament benötigt gesonderte Einstellungen.
 
-![Retraction Calibration](../../assets/images/retract-cal-title.webp)
+![Retraction Calibration](../../assets/images/3d-print/retract-cal-title.webp)
 
 ## Aktivieren in der Konfiguration
 Zuvor muss `[firmware_retraction]` in der `printer.cfg` aktiviert werden.  
@@ -29,7 +29,7 @@ Es kann folgendes Modell verwendet werden:
 Slice das Modell mit Standardeinstellungen 2 Perimter und 0 Inflill ist okay.  
 Stelle sicher dass dein Slicer auf Firmware Retraction eingestellt ist.  
 Hier am Beispiel von Orca Slicer:
-![Orcar FW Retraction](../../assets/images/orca-fw-retract.png){data-zoomable}  
+![Orcar FW Retraction](../../assets/images/3d-print/orca-fw-retract.png){data-zoomable}
 Im gcode-File solltest du nun, an den Stellen, an denen Retraction ausgeführt wird, `G10` und `G11` Angaben finden.
 
 Bevor das Modell gedruckt wird, gib folgendes in die Kommandozeile unter Fluidd/Mainsail ein.  

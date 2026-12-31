@@ -5,6 +5,6 @@ next:
 ---
 
 # Verschiedenes
-![Arduino](../assets/images/misc.webp)  
+![Arduino](../assets/images/misc/misc.webp)
 
 Bild generiert mit: [Microsoft Copilot Designer](https://www.bing.com/images/create)

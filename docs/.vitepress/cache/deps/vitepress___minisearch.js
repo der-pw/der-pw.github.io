@@ -1830,7 +1830,7 @@ var objectToNumericMapAsync = (object) => __awaiter(void 0, void 0, void 0, func
   return map;
 });
 var wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
-var SPACE_OR_PUNCTUATION = /[\n\r\p{Z}\p{P}]+/u;
+var SPACE_OR_PUNCTUATION = /[\r\n\r\p{Z}\p{P}]+/u;
 export {
   MiniSearch as default
 };

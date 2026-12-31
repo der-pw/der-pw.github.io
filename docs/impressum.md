@@ -2,6 +2,7 @@
 prev: false
 next: false
 editLink: false
+sidebar: false
 ---
 
 # Impressum
